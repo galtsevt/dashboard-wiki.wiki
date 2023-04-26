@@ -9,7 +9,7 @@ public function uploadImage(News $news, UploadImageRequest $request, ImageStorag
         dd$image);
     }  
 ```
-Получение изображений:
+### Получение изображений:
 Вы должны расширить вашу модель через `Kontur\FileStorage\App\Traits\HasImage`:
 ```php 
 class News extends Model
