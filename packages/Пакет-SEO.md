@@ -21,6 +21,10 @@ public function getDate(): string;
 ```php 
 $seoService->saveData($news);
 ```
+либо через модель 
+```php 
+$news->loadSeoFromRequest();
+```
 Автоматическая генерация карты сайта, каждый день в час ночи:  
 ```php 
 $schedule->call(function () {  
