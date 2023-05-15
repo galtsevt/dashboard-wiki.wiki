@@ -7,7 +7,7 @@
 1) Установить пакет `composer require galsevt/laravel-seo`
 2) выполнить миграции `php artisan migrate`
 ## Использование  
-Расширить модель с помощью trait  
+Расширить модель с помощью trait, после добавления данного трейта модель будет автоматически искать seo в request.
 `Galtsevt\LaravelSeo\Traits\HasSeo`  
 Добавить интерфейс SeoInterface.  
 `Galtsevt\LaravelSeo\Interfaces\SeoInterface`  
@@ -15,15 +15,6 @@
 ```php 
 public function getUrl(): string;   
 public function getDate(): string;
-```
-
-Добавление и обновление seo через SeoService передав модель методу saveData:    
-```php 
-$seoService->saveData($news);
-```
-либо через модель 
-```php 
-$news->loadSeoFromRequest();
 ```
 Автоматическая генерация карты сайта, каждый день в час ночи:  
 ```php 
