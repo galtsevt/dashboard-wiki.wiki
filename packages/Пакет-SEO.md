@@ -7,8 +7,8 @@
 1) Установить пакет `composer require galsevt/laravel-seo`
 2) выполнить миграции `php artisan migrate`
 ## Использование  
-Расширить модель с помощью trait, после добавления данного трейта модель будет автоматически искать seo в request.
-`Galtsevt\LaravelSeo\Traits\HasSeo`  
+Расширить модель с помощью trait `Galtsevt\LaravelSeo\Traits\HasSeo`  , после добавления данного трейта модель будет автоматически искать seo в request.
+
 Добавить интерфейс SeoInterface.  
 `Galtsevt\LaravelSeo\Interfaces\SeoInterface`  
 Модель должна реализовать методы интерфейса:  
